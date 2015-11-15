@@ -1,0 +1,1 @@
+参考：http://tech.meituan.com/in_depth_understanding_string_intern.html
