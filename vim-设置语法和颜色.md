@@ -1,5 +1,3 @@
-在.vimrc里面加上，如果没有，新建一个文件
-
 " Author: gashero
 " NOTE: 配置一份简单的vim配置文件
 
@@ -68,4 +66,3 @@ if has("autocmd")
     "autocmd FileType c setlocal et | setlocal sta | setlocal sw=4
     "autocmd FileType h setlocal et | setlocal sta | setlocal sw=4
 endif
-
